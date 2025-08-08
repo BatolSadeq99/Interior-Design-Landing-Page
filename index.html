@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VivaDecor - Luxury Interior Design</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white">
+
+    <!-- Navbar -->
+    <header class="relative container mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center z-10">
+        <!-- Logo -->
+        <div class="flex items-center space-x-2 mb-4 md:mb-0">
+            <!-- Simplified logo representation based on vector descriptions -->
+            <div class="w-6 h-6 rounded-sm logo-vector-3"></div>
+            <div class="w-6 h-6 rounded-sm logo-vector-2"></div>
+            <div class="w-6 h-6 rounded-sm logo-vector-1"></div>
+            <span class="text-3xl font-bold text-[#1F1F1F]">VivaDecor</span>
+        </div>
+
+        <!-- Menu -->
+        <nav class="flex flex-wrap justify-center md:justify-start space-x-6 text-lg font-semibold text-[#545454]">
+            <a href="#" class="text-[#1F1F1F] hover:text-[#545454] transition-colors duration-200">Home</a>
+            <a href="#" class="hover:text-[#1F1F1F] transition-colors duration-200">Services</a>
+            <a href="#" class="hover:text-[#1F1F1F] transition-colors duration-200">Contact</a>
+            <a href="#" class="hover:text-[#1F1F1F] transition-colors duration-200">Support</a>
+        </nav>
+
+        <!-- Sign up button -->
+        <div class="mt-4 md:mt-0">
+            <button
+                class="bg-[#1F1F1F] text-white px-8 py-3 rounded-md font-semibold text-xl hover:bg-gray-800 transition-colors duration-200">
+                Sign Up
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero"
+            class="relative container mx-auto px-4 py-16 md:py-24 flex flex-col lg:flex-row items-center justify-between overflow-hidden">
+            <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                <!-- Header -->
+                <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-medium leading-tight text-[#1F1F1F] mb-6">
+                    Designing Your Dream With Brilliance
+                </h1>
+                <!-- Sub-heading -->
+                <p class="text-lg sm:text-xl md:text-2xl font-medium leading-relaxed text-[#545454] mb-10">
+                    Elevate your spaces with bespoke interior designs that reflect your unique style and aspirations,
+                    crafted with precision and brilliance for an unforgettable living experience.
+                </p>
+                <!-- Start project button -->
+                <button
+                    class="bg-[#1F1F1F] text-white px-10 py-4 rounded-md font-semibold text-2xl hover:bg-gray-800 transition-colors duration-200 mb-12">
+                    Start Project
+                </button>
+
+                <!-- Counts -->
+                <div
+                    class="flex flex-col sm:flex-row justify-center lg:justify-start space-y-8 sm:space-y-0 sm:space-x-12 text-center">
+                    <div>
+                        <p class="text-5xl md:text-6xl font-normal text-[#545454]">400+</p>
+                        <p class="text-lg text-[#545454]">Project Complete</p>
+                    </div>
+                    <div>
+                        <p class="text-5xl md:text-6xl font-normal text-[#545454]">600+</p>
+                        <p class="text-lg text-[#545454]">Satisfied Clients</p>
+                    </div>
+                    <div>
+                        <p class="text-5xl md:text-6xl font-normal text-[#545454]">100+</p>
+                        <p class="text-lg text-[#545454]">Unique Styles</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Images -->
+            <div class="relative lg:w-1/2 flex justify-center lg:justify-end">
+                <img src="Interior Design 1.png" alt="Modern living room interior"
+                    class="w-full max-w-lg lg:max-w-none rounded-md shadow-lg object-cover mb-6 lg:mb-0"
+                    onerror="this.onerror=null;this.src='https://placehold.co/507x428/D9D9D9/1F1F1F?text=Image+1';">
+                <img src="Interior Design2.png" alt="Gray sofa in white living room"
+                    class="absolute bottom-[-10%] right-[-10%] w-3/4 max-w-md rounded-md shadow-lg object-cover hidden md:block"
+                    onerror="this.onerror=null;this.src='https://placehold.co/638x406/D9D9D9/1F1F1F?text=Image+2';">
+            </div>
+        </section>
+
+        <!-- Service Section -->
+        <section id="services" class="container mx-auto px-4 py-16 md:py-24">
+            <!-- Services header -->
+            <div class="text-center mb-12">
+                <h2 class="text-4xl sm:text-5xl font-semibold text-[#1F1F1F] inline-block relative pb-2">
+                    Our Services
+                    <span
+                        class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-[#1F1F1F] rounded-full"></span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Lighting Design -->
+                <div class="flex flex-col items-center text-center p-6 rounded-lg">
+                    <img src="https://placehold.co/72x70/D9D9D9/1F1F1F?text=💡" alt="Lighting design icon"
+                        class="w-18 h-18 mb-4 rounded-md"
+                        onerror="this.onerror=null;this.src='https://placehold.co/72x70/D9D9D9/1F1F1F?text=💡';">
+                    <h3 class="text-3xl font-semibold text-[#1F1F1F] mb-3">Lighting Design</h3>
+                    <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                        Achieve the perfect balance of ambient, task, and accent lighting for a functional atmosphere.
+                    </p>
+                </div>
+
+                <!-- Interior Design -->
+                <div class="flex flex-col items-center text-center p-6 rounded-lg">
+                    <img src="https://placehold.co/72x70/D9D9D9/1F1F1F?text=🛋️" alt="Interior design icon"
+                        class="w-18 h-18 mb-4 rounded-md"
+                        onerror="this.onerror=null;this.src='https://placehold.co/72x70/D9D9D9/1F1F1F?text=🛋️';">
+                    <h3 class="text-3xl font-semibold text-[#1F1F1F] mb-3">Interior Design</h3>
+                    <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                        From concept to completion, we oversee every detail to bring your vision to life efficiently.
+                    </p>
+                </div>
+
+                <!-- Outdoor Design -->
+                <div class="flex flex-col items-center text-center p-6 rounded-lg">
+                    <img src="https://placehold.co/72x70/D9D9D9/1F1F1F?text=🌳" alt="Outdoor design icon"
+                        class="w-18 h-18 mb-4 rounded-md"
+                        onerror="this.onerror=null;this.src='https://placehold.co/72x70/D9D9D9/1F1F1F?text=🌳';">
+                    <h3 class="text-3xl font-semibold text-[#1F1F1F] mb-3">Outdoor Design</h3>
+                    <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                        Celebrate the changing seasons with our seasonal outdoor decor services.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="section4"
+            class="container mx-auto px-4 py-16 md:py-24 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <!-- Image -->
+            <div class="lg:w-1/2 flex justify-center lg:justify-start">
+                <img src="Interior Design3.png" alt="Interior design example"
+                    class="w-full max-w-lg lg:max-w-none rounded-md shadow-lg object-cover"
+                    onerror="this.onerror=null;this.src='https://placehold.co/711x711/D9D9D9/1F1F1F?text=Section+4+Image';">
+            </div>
+
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <!-- Header -->
+                <h2 class="text-4xl sm:text-5xl font-semibold leading-tight text-[#1F1F1F] mb-6">
+                    Designing Your Dream With Brilliance
+                </h2>
+                <!-- Description -->
+                <p class="text-lg sm:text-xl font-medium leading-relaxed text-[#545454] mb-10">
+                    Elevate your spaces with bespoke interior designs that reflect your unique style and aspirations,
+                    crafted with precision and brilliance for an unforgettable living experience.
+                </p>
+
+                <!-- Accordion items -->
+                <div class="space-y-6">
+                    <div class="border-b border-gray-200 pb-4">
+                        <button class="flex justify-between items-center w-full text-left focus:outline-none"
+                            onclick="toggleAccordion('livingRoom')">
+                            <h3 class="text-2xl font-semibold text-[#1F1F1F]">Living Room Interior Design</h3>
+                            <span id="livingRoomIcon" class="text-2xl font-bold">+</span>
+                        </button>
+                        <div id="livingRoomContent" class="hidden mt-2 text-lg text-[#545454]">
+                            Our living room designs focus on comfort, style, and functionality, creating a welcoming
+                            space for relaxation and entertainment.
+                        </div>
+                    </div>
+
+                    <div class="border-b border-gray-200 pb-4">
+                        <button class="flex justify-between items-center w-full text-left focus:outline-none"
+                            onclick="toggleAccordion('commercialOffice')">
+                            <h3 class="text-2xl font-semibold text-[#1F1F1F]">Commercial Office Room Interior Design
+                            </h3>
+                            <span id="commercialOfficeIcon" class="text-2xl font-bold">+</span>
+                        </button>
+                        <div id="commercialOfficeContent" class="hidden mt-2 text-lg text-[#545454]">
+                            We design efficient and inspiring commercial office spaces that enhance productivity and
+                            reflect your brand's identity.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learn more button -->
+                <button
+                    class="mt-12 bg-[#1F1F1F] text-white px-10 py-4 rounded-md font-semibold text-2xl hover:bg-gray-800 transition-colors duration-200">
+                    Learn More
+                </button>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process"
+            class="container mx-auto px-4 py-16 md:py-24 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                <!-- Header -->
+                <h2 class="text-4xl sm:text-5xl font-semibold leading-tight text-[#1F1F1F] mb-12">
+                    Designing Your Dream in Three Simple Steps
+                </h2>
+
+                <!-- Steps -->
+                <div class="space-y-12">
+                    <!-- Step 1: Start Project -->
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-18 h-18 bg-[#1F1F1F] rounded-full flex items-center justify-center mr-6">
+                            <img src="https://placehold.co/28x28/1F1F1F/FFFFFF?text=🚀" alt="Rocket icon"
+                                class="w-7 h-7"
+                                onerror="this.onerror=null;this.src='https://placehold.co/28x28/1F1F1F/FFFFFF?text=🚀';">
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-[#1F1F1F] mb-2">Start Project</h3>
+                            <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                                Embark on your design adventure by initiating your project. Share your vision and set
+                                the stage for a bespoke design experience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Line between steps -->
+                    <div class="w-px h-16 bg-gray-400 ml-9"></div>
+
+                    <!-- Step 2: Craft -->
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-18 h-18 bg-[#1F1F1F] rounded-full flex items-center justify-center mr-6">
+                            <img src="https://placehold.co/28x28/1F1F1F/FFFFFF?text=💡" alt="Idea icon" class="w-7 h-7"
+                                onerror="this.onerror=null;this.src='https://placehold.co/28x28/1F1F1F/FFFFFF?text=💡';">
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-[#1F1F1F] mb-2">Craft</h3>
+                            <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                                Collaborate closely to achieve design excellence refining your vision and crafting
+                                brilliance into every aspect of your space.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Line between steps -->
+                    <div class="w-px h-16 bg-gray-400 ml-9"></div>
+
+                    <!-- Step 3: Execute -->
+                    <div class="flex items-start">
+                        <div
+                            class="flex-shrink-0 w-18 h-18 bg-[#1F1F1F] rounded-full flex items-center justify-center mr-6">
+                            <img src="https://placehold.co/28x28/1F1F1F/FFFFFF?text=✅" alt="Check mark icon"
+                                class="w-7 h-7"
+                                onerror="this.onerror=null;this.src='https://placehold.co/28x28/1F1F1F/FFFFFF?text=✅';">
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-[#1F1F1F] mb-2">Execute</h3>
+                            <p class="text-lg font-medium leading-relaxed text-[#545454]">
+                                Witness your vision becoming a reality as we execute the design plan with precision.
+                                Celebrate the joy of your newly transformed space.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image -->
+            <div class="lg:w-1/2 flex justify-center lg:justify-end">
+                <img src="Interior Design4.png"
+                    alt="Luxury living room with bookshelf"
+                    class="w-full max-w-lg lg:max-w-none rounded-md shadow-lg object-cover"
+                    onerror="this.onerror=null;this.src='https://placehold.co/698x851/D9D9D9/1F1F1F?text=Process+Image';">
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials"
+            class="container mx-auto px-4 py-16 md:py-24 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                <!-- Header -->
+                <h2 class="text-4xl sm:text-5xl font-semibold leading-tight text-[#1F1F1F] mb-12">
+                    What Our Customers Say About Us
+                </h2>
+                <!-- Image -->
+                <img src="Interior Desgin5.png"
+                    alt="White wood living room" class="w-full max-w-lg lg:max-w-none rounded-md shadow-lg object-cover"
+                    onerror="this.onerror=null;this.src='https://placehold.co/711x711/D9D9D9/1F1F1F?text=Testimonial+Image';">
+            </div>
+
+            <div class="lg:w-1/2 relative overflow-hidden">
+                <div id="testimonial-slides" class="testimonial-carousel">
+                    <!-- Testimonial 1 -->
+                    <div
+                        class="testimonial-slide bg-[#1F1F1F] text-white p-8 rounded-md shadow-lg flex flex-col items-center text-center">
+                        <p class="text-8xl font-medium text-white mb-6">“</p>
+                        <p class="text-xl sm:text-2xl leading-relaxed mb-8">
+                            Working with your design team was an absolute pleasure. The attention to detail and
+                            creativity exceeded my expectations. Thank you for making my home beautiful!
+                        </p>
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/72x72/D9D9D9/1F1F1F?text=SC" alt="Sophie Carter"
+                                class="w-18 h-18 rounded-full object-cover mr-4"
+                                onerror="this.onerror=null;this.src='https://placehold.co/72x72/D9D9D9/1F1F1F?text=SC';">
+                            <div>
+                                <p class="text-xl font-semibold">Sophie Carter</p>
+                                <p class="text-base text-gray-400">New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div
+                        class="testimonial-slide bg-[#1F1F1F] text-white p-8 rounded-md shadow-lg flex flex-col items-center text-center">
+                        <p class="text-8xl font-medium text-white mb-6">“</p>
+                        <p class="text-xl sm:text-2xl leading-relaxed mb-8">
+                            Exceptional service! From the initial consultation to the final reveal, your team
+                            demonstrated professionalism and a keen eye for design. Highly recommend!
+                        </p>
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/72x72/D9D9D9/1F1F1F?text=JB" alt="James Bennett"
+                                class="w-18 h-18 rounded-full object-cover mr-4"
+                                onerror="this.onerror=null;this.src='https://placehold.co/72x72/D9D9D9/1F1F1F?text=JB';">
+                            <div>
+                                <p class="text-xl font-semibold">James Bennett</p>
+                                <p class="text-base text-gray-400">Toronto, Canada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <div class="flex justify-center mt-8 space-x-4">
+                    <button onclick="prevTestimonial()"
+                        class="bg-[#F1F1F1] p-4 rounded-md hover:bg-gray-300 transition-colors duration-200">
+                        <svg class="w-6 h-6 text-[#464646]" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <button onclick="nextTestimonial()"
+                        class="bg-[#F1F1F1] p-4 rounded-md hover:bg-gray-300 transition-colors duration-200">
+                        <svg class="w-6 h-6 text-[#464646]" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section id="newsletter" class="container mx-auto px-4 py-16 md:py-24 text-center">
+            <h2 class="text-4xl sm:text-5xl font-semibold leading-tight text-[#1F1F1F] mb-6">
+                Subscribe to Our Newsletter for Design Insights
+            </h2>
+            <p class="text-lg sm:text-xl font-medium leading-relaxed text-[#545454] mb-12 max-w-3xl mx-auto">
+                Be the first to discover trends, inspirations, and special offers as we bring the world of design
+                directly to your inbox.
+            </p>
+
+            <div
+                class="relative max-w-3xl mx-auto bg-white shadow-lg rounded-md p-4 flex flex-col sm:flex-row items-center">
+                <div class="flex items-center w-full sm:w-auto flex-grow mb-4 sm:mb-0 sm:mr-4">
+                    <svg class="w-6 h-6 text-[#8C8C8C] mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-18 4v7a2 2 0 002 2h14a2 2 0 002-2v-7m-18 0l-4 4m22-4l-4 4m-12 4h.01M12 12h.01">
+                        </path>
+                    </svg>
+                    <input type="email" placeholder="Enter your email address"
+                        class="flex-grow text-lg md:text-xl font-medium text-[#8C8C8C] outline-none border-none bg-transparent py-2">
+                </div>
+                <button
+                    class="bg-[#1F1F1F] text-white px-8 py-4 rounded-md font-semibold text-xl hover:bg-gray-800 transition-colors duration-200 w-full sm:w-auto">
+                    Subscribe
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1F1F1F] text-white py-16 px-4">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Logo and Description -->
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center space-x-2 mb-4">
+                    <!-- Simplified logo representation for footer -->
+                    <div class="w-6 h-6 rounded-sm footer-logo-vector-3"></div>
+                    <div class="w-6 h-6 rounded-sm footer-logo-vector-2"></div>
+                    <div class="w-6 h-6 rounded-sm footer-logo-vector-1"></div>
+                    <span class="text-3xl font-bold text-white">VivaDecor</span>
+                </div>
+                <p class="text-base leading-relaxed text-[#D1D1D1]">
+                    VivaDecor your premier destination for luxury and modern interior design.
+                </p>
+                <div class="flex space-x-4 mt-6">
+                    <a href="#"
+                        class="w-9 h-9 bg-[#313131] rounded-md flex items-center justify-center hover:bg-gray-600 transition-colors duration-200">
+                        <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd"
+                                d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33V22C18.343 21.128 22 16.991 22 12z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="w-9 h-9 bg-[#313131] rounded-md flex items-center justify-center hover:bg-gray-600 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M8.29 20.251c1.804 0 3.526-.583 4.97-1.745 1.443-1.162 2.53-2.73 3.16-4.507.63-1.777.787-3.66.452-5.464-.335-1.803-1.168-3.46-2.404-4.815-1.236-1.355-2.79-2.324-4.507-2.827-1.717-.503-3.51-.59-5.22-.259-1.71.332-3.237 1.15-4.43 2.42-1.192 1.27-1.99 2.83-2.31 4.507-.32 1.677-.206 3.46.335 5.167.54 1.707 1.48 3.23 2.79 4.41 1.31 1.18 2.87 1.99 4.54 2.31 1.67.32 3.46.206 5.167-.335 1.707-.54 3.23-1.48 4.41-2.79 1.18-1.31 1.99-2.87 2.31-4.54.32-1.67.206-3.46-.335-5.167-.54-1.707-1.48-3.23-2.79-4.41-1.31-1.18-2.87-1.99-4.54-2.31-1.67-.32-3.46-.206-5.167.335-1.707.54-3.23 1.48-4.41 2.79-1.18 1.31-1.99 2.87-2.31 4.54-.32 1.67-.206 3.46.335 5.167.54 1.707 1.48 3.23 2.79 4.41 1.31 1.18 2.87 1.99 4.54 2.31 1.67.32 3.46.206 5.167-.335.54-1.707 1.48-3.23 2.79-4.41 1.31-1.18 2.87-1.99 4.54-2.31 1.67-.32 3.46-.206 5.167-.335z" />
+                            <path fill-rule="evenodd"
+                                d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.623 5.372c.446 0 .81.364.81.81s-.364.81-.81.81-.81-.364-.81-.81.364-.81.81-.81zm-1.897 1.442c-2.364 0-4.288 1.924-4.288 4.288s1.924 4.288 4.288 4.288 4.288-1.924 4.288-4.288-1.924-4.288-4.288-4.288z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="w-9 h-9 bg-[#313131] rounded-md flex items-center justify-center hover:bg-gray-600 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.623 5.372c.446 0 .81.364.81.81s-.364.81-.81.81-.81-.364-.81-.81.364-.81.81-.81zm-1.897 1.442c-2.364 0-4.288 1.924-4.288 4.288s1.924 4.288 4.288 4.288 4.288-1.924 4.288-4.288-1.924-4.288-4.288-4.288z" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="w-9 h-9 bg-[#313131] rounded-md flex items-center justify-center hover:bg-gray-600 transition-colors duration-200">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Our Services Links -->
+            <div>
+                <h3 class="text-xl font-semibold text-white mb-4">Our Services</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Interior
+                            design</a></li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Outdoor
+                            design</a></li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Lighting
+                            design</a></li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Office
+                            design</a></li>
+                </ul>
+            </div>
+
+            <!-- Company Links -->
+            <div>
+                <h3 class="text-xl font-semibold text-white mb-4">Company</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Reviews</a>
+                    </li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Careers</a>
+                    </li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Pricing</a>
+                    </li>
+                    <li><a href="#" class="text-[#D1D1D1] hover:text-white transition-colors duration-200">Press
+                            inquiries</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div>
+                <h3 class="text-xl font-semibold text-white mb-4">Contact</h3>
+                <ul class="space-y-2">
+                    <li><a href="mailto:info@vivadecor.com"
+                            class="text-[#D1D1D1] hover:text-white transition-colors duration-200">info@vivadecor.com</a>
+                    </li>
+                    <li class="text-[#D1D1D1]">Design Avenue Cityville, CA 90210 United States</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-[#D1D1D1] text-sm mt-12">
+            &copy; 2025 VivaDecor. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Testimonial Carousel Logic
+        let currentTestimonial = 0;
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const totalSlides = slides.length;
+
+        function showTestimonial(index) {
+            if (index >= totalSlides) {
+                currentTestimonial = 0;
+            } else if (index < 0) {
+                currentTestimonial = totalSlides - 1;
+            } else {
+                currentTestimonial = index;
+            }
+            const offset = -currentTestimonial * 100;
+            document.getElementById('testimonial-slides').style.transform = `translateX(${offset}%)`;
+        }
+
+        function nextTestimonial() {
+            showTestimonial(currentTestimonial + 1);
+        }
+
+        function prevTestimonial() {
+            showTestimonial(currentTestimonial - 1);
+        }
+
+        // Accordion Logic for Section 4
+        function toggleAccordion(id) {
+            const content = document.getElementById(id + 'Content');
+            const icon = document.getElementById(id + 'Icon');
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.textContent = '-';
+            } else {
+                content.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+
+        // Initial display for testimonials
+        window.onload = function () {
+            showTestimonial(0);
+        };
+    </script>
+</body>
+
+</html>

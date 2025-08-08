@@ -1,0 +1,43 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1F1F1F;
+    overflow-x: hidden;
+}
+
+
+.logo-vector-1 {
+    background-color: #1F1F1F;
+}
+
+.logo-vector-2 {
+    background-color: #1F1F1F;
+}
+
+.logo-vector-3 {
+    background-color: #1F1F1F;
+}
+
+.footer-logo-vector-1 {
+    background-color: #FFFFFF;
+}
+
+.footer-logo-vector-2 {
+    background-color: #FFFFFF;
+}
+
+.footer-logo-vector-3 {
+    background-color: #FFFFFF;
+}
+
+
+.testimonial-carousel {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.testimonial-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 1rem;
+}
+
